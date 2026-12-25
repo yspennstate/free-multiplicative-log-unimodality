@@ -1,5 +1,7 @@
 # Free multiplicative convolution and log-unimodality: three questions of Hasebe, Ueda and Wang
 
+Zenodo: [doi:10.5281/zenodo.23329507](https://doi.org/10.5281/zenodo.23329507) (all versions).
+
 DOI: [10.13140/rg.2.2.33569.16481](https://doi.org/10.13140/rg.2.2.33569.16481)
 
 Yitzchak Shmalo
